@@ -1,0 +1,24 @@
+<style>
+@media print {
+    body * { visibility: hidden; }
+    #printBill, #printBill * { visibility: visible; }
+    #printBill { 
+        position: absolute; 
+        left: 0; top: 0; 
+        width: 100% !important; 
+        margin: 0 !important; 
+        padding: 0 !important;
+        box-shadow: none !important;
+        border: none !important;
+    }
+    .no-print { display: none !important; }
+}
+
+/* Bill ko thoda lamba aur bada dikhane ke liye */
+.bill-container {
+    min-height: 800px; /* Lambai badhane ke liye */
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+}
+<style>
